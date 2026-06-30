@@ -1,0 +1,27 @@
+### Cadastro
+POST http://localhost:5145/api/aluno/cadastrar
+Content-Type: application/json
+
+{
+    "nome" : "Andre",
+    "Plano" : "Semestral"
+}
+
+### Listar
+GET http://localhost:5145/api/aluno/listar
+
+### Check-in
+PUT http://localhost:5145/api/aluno/checkin/1
+
+
+### Check-out
+PUT http://localhost:5145/api/aluno/checkout/1
+
+### Presentes
+GET http://localhost:5145/api/aluno/presentes
+
+### Ausentes
+GET http://localhost:5145/api/aluno/ausentes
+
+### Mais frequente
+GET http://localhost:5145/api/aluno/maisfrequente
